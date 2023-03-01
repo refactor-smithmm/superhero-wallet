@@ -31,10 +31,6 @@ export default defineComponent({
 </script>
 
 <style lang="scss" scoped>
-@use '../../styles/variables';
-@use '../../styles/mixins';
-@use '../../styles/typography';
-
 .token-list-wrapper {
   position: relative;
   padding-top: 4px;
