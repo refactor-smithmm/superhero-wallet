@@ -16,7 +16,7 @@
       data-cy="aepp"
     >
       <span class="app-name">{{ sender.name }}</span>
-      ({{ sender.address }}) {{ $t('pages.connectConfirm.websiteRequestconnect') }}
+      ({{ sender.address }}) {{ $t('pages.connectConfirm.websiteRequestConnect') }}
     </div>
 
     <div class="permissions">
