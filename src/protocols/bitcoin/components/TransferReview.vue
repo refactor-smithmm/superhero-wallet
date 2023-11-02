@@ -42,7 +42,7 @@ import { ProtocolAdapterFactory } from '@/lib/ProtocolAdapterFactory';
 import TransferReviewBase from '@/popup/components/TransferSend/TransferReviewBase.vue';
 import DetailsItem from '@/popup/components/DetailsItem.vue';
 import TokenAmount from '@/popup/components/TokenAmount.vue';
-import { BTC_SYMBOL, BTC_CONTRACT_ID } from '@/protocols/bitcoin/config';
+import { BTC_SYMBOL } from '@/protocols/bitcoin/config';
 import BigNumber from 'bignumber.js';
 
 export default defineComponent({
@@ -67,7 +67,6 @@ export default defineComponent({
 
     const loading = ref<boolean>(false);
 
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     function openTransactionFailedModal(msg: string) {
       openDefaultModal({
         title: t('modals.transaction-failed.msg'),
@@ -127,7 +126,6 @@ export default defineComponent({
     return {
       PROTOCOL_BITCOIN,
       BTC_SYMBOL,
-      BTC_CONTRACT_ID,
       loading,
       submit,
     };

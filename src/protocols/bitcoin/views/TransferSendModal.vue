@@ -36,17 +36,17 @@ import type {
   TransferSendStep,
 } from '@/types';
 import {
-  useBalances,
-  useCurrencies,
-} from '@/composables';
-
-import TransferSendBase from '@/popup/components/Modals/TransferSendBase.vue';
-import {
   PROTOCOL_BITCOIN,
   PROTOCOL_VIEW_TRANSFER_SEND,
   TRANSFER_SEND_STEPS,
 } from '@/constants';
 import { ProtocolAdapterFactory } from '@/lib/ProtocolAdapterFactory';
+import {
+  useBalances,
+  useCurrencies,
+} from '@/composables';
+
+import TransferSendBase from '@/popup/components/Modals/TransferSendBase.vue';
 import TransferReview from '../components/TransferReview.vue';
 import TransferSendForm from '../components/TransferSendForm.vue';
 
