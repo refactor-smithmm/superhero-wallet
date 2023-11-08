@@ -11,8 +11,8 @@
 import { defineComponent, PropType } from 'vue';
 import { IonPage } from '@ionic/vue';
 
-import { useAccounts } from '@/composables';
 import type { IonicLifecycleStatus } from '@/types';
+import { useAccounts } from '@/composables';
 
 import AccountDetailsTransactionsBase from '@/popup/components/AccountDetailsTransactionsBase.vue';
 
